@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worldly Search Engine
+  
+</title>
+<link rel="stylesheet" href="STYLE.CSS">
+<script type="text/javascript" defer src="INDEX.JS"></script>
+
+</head>
+
+<body>    
+    <header>
+    <h1>Welcome to the Worldly Search Engine</h1>
+    <nav>    
+    <ul>
+        <li><a href="#home">Home</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#settings">Settings</a></li>
+        </ul>
+    </nav>
+    
+    
+    </header>
+    
+    <main>
+        <section id="home">
+            
+    <p>With this powerful search engine you're able to comfortably and swiftly search for any word.Its as easy as entering a word into the form provided below and clicking the search button.</p>
+    <form action="/search" method="get">
+        <input id="search-input" type="text" name="query" placeholder="Searching..." required>
+        <button type="submit">Search</button>
+    </form>
+        </section>
+    
+
+    <div id="results-table">
+        <h2>Details on the word:</h2>
+        <hr>
+        <table>
+        <tr id="head">
+            <th>Definition</th>
+            <th>Synonyms</th>
+            <th>Part of Speech</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+        <td id="defination"></td>
+        <td id="synonym"></td>
+        <td id="part-of-speech"></td>
+        <td id="example"></td>
+        </tr>
+        </table>
+        <button id="clear-button">Clear</button>
+    </div>
+
+    </main>
+</body>
+</html>

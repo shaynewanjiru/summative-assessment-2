@@ -1,0 +1,70 @@
+h1{
+    background-color: rgb(121, 79, 173);
+    color: pink;
+    font-size: 35px;
+}
+header{
+  background-color: rgb(121, 79, 173);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 10px 8px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+body { 
+    background-color: whitesmoke;
+}
+
+p , h2{
+    background-color: lightpink;
+    color: black;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 3px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 12px;
+}
+nav ul li a{
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+hr {
+  color: black;
+  height: 1px;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  background-color: lightpink;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+  border-color: blueviolet;
+  vertical-align: bottom;
+}
+
+#results-table table th,
+#results-table table td {
+  vertical-align: bottom;
+}

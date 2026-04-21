@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../summative-assesment-2"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "summative-assessment-2"
+	}
+}
